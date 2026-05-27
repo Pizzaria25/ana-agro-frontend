@@ -1,0 +1,113 @@
+@import "@fontsource/instrument-serif/400.css";
+@import "@fontsource/instrument-serif/400-italic.css";
+@import "@fontsource-variable/inter";
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@font-face {
+  font-family: "Geist Sans";
+  src: url("/fonts/Geist-Variable.woff2") format("woff2");
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: swap;
+}
+
+@layer base {
+  :root {
+    --background: 0 0% 4%;
+    --foreground: 0 0% 96%;
+    --card: 0 0% 7%;
+    --card-foreground: 0 0% 96%;
+    --popover: 0 0% 4%;
+    --popover-foreground: 0 0% 96%;
+    --primary: 152 64% 47%;
+    --primary-foreground: 0 0% 4%;
+    --secondary: 0 0% 11%;
+    --secondary-foreground: 0 0% 96%;
+    --muted: 0 0% 11%;
+    --muted-foreground: 0 0% 43%;
+    --accent: 152 64% 47%;
+    --accent-foreground: 0 0% 4%;
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 0 0% 98%;
+    --border: 0 0% 18%;
+    --input: 0 0% 18%;
+    --ring: 152 64% 47%;
+    --radius: 0.75rem;
+  }
+
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    @apply bg-dark text-body-text antialiased;
+    font-family: "Geist Sans", sans-serif;
+    overflow-x: hidden;
+  }
+
+  * {
+    @apply border-mid-gray;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    font-family: "Geist Sans", sans-serif;
+    color: #f6f6f6;
+  }
+}
+
+@layer utilities {
+  .font-display {
+    font-family: "Instrument Serif", serif;
+  }
+
+  .font-whatsapp {
+    font-family: "Inter", sans-serif;
+  }
+
+  .text-gradient-green {
+    background: linear-gradient(135deg, #2cc97a, #35e88d);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+  }
+
+  .glass-card {
+    background: rgba(28, 28, 28, 0.6);
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+    border: 1px solid rgba(255, 255, 255, 0.08);
+  }
+
+  .glass-card-hover:hover {
+    border-color: rgba(255, 255, 255, 0.15);
+    transform: translateY(-4px);
+    box-shadow: 0 8px 32px rgba(44, 201, 122, 0.1);
+  }
+
+  .brand-gradient {
+    background: linear-gradient(135deg, #1a3c2a, #2d5a3d, #1a3c2a);
+  }
+
+  .brand-gradient-2 {
+    background: linear-gradient(135deg, #1a4d3a, #2d6b4a, #1a4d3a);
+  }
+
+  .glow-orb {
+    background: radial-gradient(ellipse at 50% 50%, rgba(44, 201, 122, 0.12) 0%, transparent 70%);
+  }
+
+  .white-glow {
+    background: radial-gradient(ellipse at 50% 50%, rgba(255, 255, 255, 0.08) 0%, transparent 60%);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
